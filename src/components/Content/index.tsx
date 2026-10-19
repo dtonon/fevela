@@ -6,7 +6,7 @@ import { cn } from '@/lib/utils'
 import mediaUpload from '@/services/media-upload.service'
 import { TImetaInfo } from '@/types'
 import { Event } from '@nostr/tools/wasm'
-import { parse } from '@nostr/tools/nip27'
+import { parseContent } from '@/lib/content'
 import { neventEncode, naddrEncode, nprofileEncode } from '@nostr/tools/nip19'
 import { ReactElement, useMemo } from 'react'
 import { EmbeddedHashtag, EmbeddedMention, EmbeddedNote, EmbeddedWebsocketUrl } from '../Embedded'
@@ -37,7 +37,7 @@ export default function Content({
     const allImages: TImetaInfo[] = []
     let imageIndex = 0
 
-    for (const block of parse(translatedEvent ?? event ?? content ?? '')) {
+    for (const block of parseContent(translatedEvent ?? event ?? content ?? '')) {
       switch (block.type) {
         case 'text': {
           // Preserve newlines even in otherwise-empty text blocks

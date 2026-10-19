@@ -1,4 +1,4 @@
-import { parse } from '@nostr/tools/nip27'
+import { parseContent } from '@/lib/content'
 import { neventEncode, naddrEncode, nprofileEncode } from '@nostr/tools/nip19'
 import { detectLanguage } from '@/lib/utils'
 import { useTranslationService } from '@/providers/TranslationServiceProvider'
@@ -24,7 +24,7 @@ export default function ProfileAbout({ about, className }: { about?: string; cla
     if (!about) return null
 
     const nodes: ReactElement[] = []
-    for (const block of parse(translatedAbout ?? about)) {
+    for (const block of parseContent(translatedAbout ?? about)) {
       switch (block.type) {
         case 'text': {
           nodes.push(<span key={nodes.length}>{block.text}</span>)

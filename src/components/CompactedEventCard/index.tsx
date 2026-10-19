@@ -1,4 +1,4 @@
-import { parse } from '@nostr/tools/nip27'
+import { parseContent } from '@/lib/content'
 import { Separator } from '@/components/ui/separator'
 import { Skeleton } from '@/components/ui/skeleton'
 import { isMentioningMutedUsers, isReplyNoteEvent } from '@/lib/event'
@@ -301,7 +301,7 @@ async function getPreviewText(event: Event): Promise<string> {
 
   let plainText = ''
 
-  for (const block of parse(event.content)) {
+  for (const block of parseContent(event.content)) {
     switch (block.type) {
       case 'text': {
         plainText += block.text
