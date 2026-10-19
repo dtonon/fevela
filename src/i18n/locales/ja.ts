@@ -515,6 +515,8 @@ export default {
     Synching: '同期中 {{current}}/{{total}} プロフィール',
     'Protected event (NIP-70)': '保護されたイベント (NIP-70)',
     Protected: '保護',
-    Replying: '返信中'
+    Replying: '返信中',
+    'Show full URL': 'URL全体を表示',
+    'Hide full URL': 'URL全体を隠す'
   }
 }

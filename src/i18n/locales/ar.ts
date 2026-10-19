@@ -511,6 +511,8 @@ export default {
     Synching: 'المزامنة {{current}}/{{total}} ملفات تعريف',
     'Protected event (NIP-70)': 'حدث محمي (NIP-70)',
     Protected: 'محمي',
-    Replying: 'يرد'
+    Replying: 'يرد',
+    'Show full URL': 'إظهار الرابط الكامل',
+    'Hide full URL': 'إخفاء الرابط الكامل'
   }
 }

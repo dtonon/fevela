@@ -509,6 +509,8 @@ export default {
     Synching: 'กำลังซิงค์ {{current}}/{{total}} โปรไฟล์',
     'Protected event (NIP-70)': 'เหตุการณ์ที่ได้รับการป้องกัน (NIP-70)',
     Protected: 'ป้องกัน',
-    Replying: 'กำลังตอบกลับ'
+    Replying: 'กำลังตอบกลับ',
+    'Show full URL': 'แสดง URL แบบเต็ม',
+    'Hide full URL': 'ซ่อน URL แบบเต็ม'
   }
 }

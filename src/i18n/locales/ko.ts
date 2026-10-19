@@ -515,6 +515,8 @@ export default {
     Synching: '동기화 중 {{current}}/{{total}} 프로필',
     'Protected event (NIP-70)': '보호된 이벤트 (NIP-70)',
     Protected: '보호됨',
-    Replying: '답글 중'
+    Replying: '답글 중',
+    'Show full URL': '전체 URL 보기',
+    'Hide full URL': '전체 URL 숨기기'
   }
 }

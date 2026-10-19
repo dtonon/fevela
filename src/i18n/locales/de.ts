@@ -558,6 +558,8 @@ export default {
     Synching: 'Synchronisierung {{current}}/{{total}} Profile',
     'Protected event (NIP-70)': 'Geschütztes Ereignis (NIP-70)',
     Protected: 'Geschützt',
-    Replying: 'Antwortet'
+    Replying: 'Antwortet',
+    'Show full URL': 'Vollständige URL anzeigen',
+    'Hide full URL': 'Vollständige URL ausblenden'
   }
 }

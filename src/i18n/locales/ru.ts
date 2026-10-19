@@ -523,6 +523,8 @@ export default {
     Synching: 'Синхронизация {{current}}/{{total}} профилей',
     'Protected event (NIP-70)': 'Защищённое событие (NIP-70)',
     Protected: 'Защищённый',
-    Replying: 'Отвечает'
+    Replying: 'Отвечает',
+    'Show full URL': 'Показать полный URL',
+    'Hide full URL': 'Скрыть полный URL'
   }
 }

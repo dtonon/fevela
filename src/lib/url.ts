@@ -108,52 +108,11 @@ export function isLocalNetworkUrl(urlString: string): boolean {
   }
 }
 
-export const truncateUrl = (url: string, maxLength: number = 40) => {
-  try {
-    const urlObj = new URL(url)
-    let domain = urlObj.hostname
-    let path = urlObj.pathname
+export const URL_DISPLAY_MAX_LENGTH = 60
 
-    if (domain.startsWith('www.')) {
-      domain = domain.slice(4)
-    } else if (domain.startsWith('m.')) {
-      domain = domain.slice(2)
-    }
+export const formatDisplayUrl = (url: string) => url.replace(/^https:\/\//i, '')
 
-    if (!path || path === '/') {
-      return domain
-    }
-
-    if (path.endsWith('/')) {
-      path = path.slice(0, -1)
-    }
-
-    if (domain === 'youtube.com') {
-      const v = urlObj.searchParams.get('v')
-      if (v) path += '?v=' + v
-    }
-
-    const u = domain + path
-
-    if (u.length > maxLength) {
-      return domain + path.slice(0, maxLength - domain.length - 3) + '...'
-    }
-
-    return u
-  } catch {
-    // invalid URL
-    let truncated = url
-    if (truncated.startsWith('https://')) {
-      truncated = truncated.slice(8)
-    } else if (truncated.startsWith('http://')) {
-      truncated = truncated.slice(7)
-    }
-    if (truncated.startsWith('www.')) {
-      truncated = truncated.slice(4)
-    }
-    if (truncated.length > maxLength) {
-      return truncated.slice(0, maxLength - 3) + '...'
-    }
-    return truncated
-  }
+export const truncateUrl = (url: string, maxLength: number = URL_DISPLAY_MAX_LENGTH) => {
+  const display = formatDisplayUrl(url)
+  return display.length > maxLength ? display.slice(0, maxLength - 1) + '…' : display
 }

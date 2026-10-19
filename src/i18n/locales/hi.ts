@@ -518,6 +518,8 @@ export default {
     Synching: 'सिंक हो रहा है {{current}}/{{total}} प्रोफाइल',
     'Protected event (NIP-70)': 'संरक्षित इवेंट (NIP-70)',
     Protected: 'संरक्षित',
-    Replying: 'जवाब दे रहे हैं'
+    Replying: 'जवाब दे रहे हैं',
+    'Show full URL': 'पूरा URL दिखाएँ',
+    'Hide full URL': 'पूरा URL छिपाएँ'
   }
 }

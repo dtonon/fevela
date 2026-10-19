@@ -582,6 +582,8 @@ export default {
     Synching: 'Downloading from {{current}}/{{total}} profiles',
     'Protected event (NIP-70)': 'Protected event (NIP-70)',
     Protected: 'Protected',
-    Replying: 'Replying to'
+    Replying: 'Replying to',
+    'Show full URL': 'Show full URL',
+    'Hide full URL': 'Hide full URL'
   }
 }

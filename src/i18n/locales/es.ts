@@ -521,6 +521,8 @@ export default {
     Synching: 'Sincronizando {{current}}/{{total}} perfiles',
     'Protected event (NIP-70)': 'Evento protegido (NIP-70)',
     Protected: 'Protegido',
-    Replying: 'Respondiendo'
+    Replying: 'Respondiendo',
+    'Show full URL': 'Mostrar URL completa',
+    'Hide full URL': 'Ocultar URL completa'
   }
 }

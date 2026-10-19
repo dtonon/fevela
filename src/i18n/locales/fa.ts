@@ -516,6 +516,8 @@ export default {
     Synching: 'همگام‌سازی {{current}}/{{total}} نمایه',
     'Protected event (NIP-70)': 'رویداد محافظت‌شده (NIP-70)',
     Protected: 'محافظت‌شده',
-    Replying: 'در حال پاسخ'
+    Replying: 'در حال پاسخ',
+    'Show full URL': 'نمایش نشانی کامل',
+    'Hide full URL': 'پنهان کردن نشانی کامل'
   }
 }
